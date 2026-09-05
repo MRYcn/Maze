@@ -33,9 +33,9 @@ def arrow_offload(loc, n):
     elif n == 1:
         return (loc[0] + 10, loc[1] - 10)
     elif n == 2:
-        return (loc[0] - 10, loc[1] + 10)
-    elif n == 3:
         return (loc[0] + 10, loc[1] + 10)
+    elif n == 3:
+        return (loc[0] - 10, loc[1] + 10)
 
 
 map_dict["start"] = [x_loc(start_loc[0]), y_loc(start_loc[1])]

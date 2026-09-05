@@ -22,7 +22,7 @@ class Data_Manager:
             'data': {
                 'map': [0],
                 'preference': {
-                    'directional_guidance': True
+                    'directional_guidance': False
                 },
                 'coins': 0
             }
