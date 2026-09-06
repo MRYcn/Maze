@@ -8,6 +8,7 @@ from three import Three
 from four import Four
 from floor import Floor
 from arrow import Arrow
+from coin import Coin
 
 
 # map loader and manager
@@ -176,6 +177,12 @@ class Map_Manager:
                 floor.loc = (attr[0], attr[1])
                 floor.ang = attr[2]
                 self.map_sufs.append(floor)
+
+        if 'coin' in map_dict.keys():
+            for attr in map_dict['coin']:
+                coin = Coin(self.game, attr[2], attr[3])
+                coin.loc = (attr[0], attr[1])
+                self.map_sufs.append(coin)
 
         if 'arrow' in map_dict.keys():
             for attr in map_dict['arrow']:

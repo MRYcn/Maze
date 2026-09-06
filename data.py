@@ -7,7 +7,7 @@ from packaging import version
 class Data_Manager:
     def __init__(self):
         self.DEF_DATA = {
-            'version': '1.0.2',
+            'version': '1.0.3',
             'user': {
                 'id': str(uuid.uuid4()),
                 'name': 'Guest',
@@ -24,7 +24,8 @@ class Data_Manager:
                 'preference': {
                     'directional_guidance': False
                 },
-                'coins': 0
+                'coins': 0,
+                'coin_collected':{}
             }
         }
         USER_HOME = os.path.expanduser('~')

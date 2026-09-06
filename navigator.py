@@ -21,6 +21,7 @@ class Navigator:
         self.mm = Map_Manager(self)
         self.end = None
         self.start = None
+        self.coin_sufs=[]
 
         self.directional_guidance = game.data['data']['preference']['directional_guidance']
 
@@ -38,9 +39,27 @@ class Navigator:
 
                 self.directional_guidance = self.game.data['data']['preference']['directional_guidance']
 
+            if not self.coin_sufs:
+                for suf in self.mm.map_sufs:
+                    if suf.__class__.__name__ == 'Coin':
+                        self.coin_sufs.append(suf)
+
+        if self.coin_sufs:
+            for suf in self.coin_sufs:
+                if suf.__class__.__name__ == "Coin" and suf.loc == (600, 255):
+                    if self.game.ui4.i not in self.game.data['data']['coin_collected'].keys() or (self.game.ui4.i in self.game.data['data']['coin_collected'].keys() and suf.id not in self.game.data['data']['coin_collected'][self.game.ui4.i]):
+                        self.game.data['data']['coins'] += suf.num
+                        if self.game.ui4.i not in self.game.data['data']['coin_collected'].keys():
+                            self.game.data['data']['coin_collected'][self.game.ui4.i] = []
+                        self.game.data['data']['coin_collected'][self.game.ui4.i].append(suf.id)
+                    break
+
+
+
         if self.end and self.end.loc == (600, 255):
             self.game.st = 9
             self.end = None
+            self.coin_sufs = []
             self.game.beginning = True
             if self.game.ui4.i + 1 not in self.game.data['data']['map']:
                 self.game.data['data']['map'].append(self.game.ui4.i + 1)

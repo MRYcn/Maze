@@ -59,7 +59,7 @@ class UI7:
         self.alpha_timer += self.game.dt
         if self.coin_all_alpha != 0 and self.alpha_timer >= 50:
             self.alpha_timer -= 50
-            self.coin_all_alpha -= 3
+            self.coin_all_alpha -= 2
             self.coin_back.set_alpha(self.coin_all_alpha)
             self.coin_num_suf.set_alpha(self.coin_all_alpha)
             for suf in self.coin_sufs:
