@@ -8,10 +8,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="1ec7c00b-4d51-407a-adb2-c1dc6427b459" name="更改" comment="新增Coin类，地图绘制金币图像，可拾取一次。优化文件结构。">
+    <list default="true" id="1ec7c00b-4d51-407a-adb2-c1dc6427b459" name="更改" comment="添加地图17。">
+      <change afterPath="$PROJECT_DIR$/map17.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/map_generate/map.xlsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/coin.py" beforeDir="false" afterPath="$PROJECT_DIR$/coin.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/navigator.py" beforeDir="false" afterPath="$PROJECT_DIR$/navigator.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/maps.py" beforeDir="false" afterPath="$PROJECT_DIR$/maps.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ui3.py" beforeDir="false" afterPath="$PROJECT_DIR$/ui3.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -60,29 +62,29 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.data.executor": "Run",
-    "Python.main.executor": "Run",
-    "Python.map_generator.executor": "Run",
-    "Python.map_generator2.executor": "Run",
-    "Python.maps.executor": "Debug",
-    "Python.ui10.executor": "Run",
-    "Python.ui6.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "main",
-    "last_opened_file_path": "/home/mry/下载/Maze/map_tmp",
-    "nodejs_package_manager_path": "npm",
-    "run.code.analysis.last.selected.profile": "aDefault",
-    "settings.editor.selected.configurable": "settings.json.schema",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.data.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;Python.map_generator.executor&quot;: &quot;Run&quot;,
+    &quot;Python.map_generator2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.maps.executor&quot;: &quot;Debug&quot;,
+    &quot;Python.ui10.executor&quot;: &quot;Run&quot;,
+    &quot;Python.ui6.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/mry/下载/Maze/map_tmp&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;run.code.analysis.last.selected.profile&quot;: &quot;aDefault&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;settings.json.schema&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="PyConsoleOptionsProvider">
     <option name="myPythonConsoleState">
       <console-settings module-name="Maze" is-module-sdk="true">
@@ -126,30 +128,6 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="map_generator" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="Maze" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/map_tmp" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
-      <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/map_tmp/map_generator.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
     <configuration name="map_generator2" type="PythonConfigurationType" factoryName="Python">
       <module name="Maze" />
       <option name="ENV_FILES" value="" />
@@ -159,13 +137,13 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="D:\documents\pyprojects\Maze\map_tmp" />
+      <option name="WORKING_DIRECTORY" value="D:\documents\pyprojects\Maze\map_generate" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
       <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/map_tmp/map_generator2.0.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/map_generate/map_generator2.0.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -177,13 +155,7 @@
     <list>
       <item itemvalue="Python.main" />
       <item itemvalue="Python.map_generator2" />
-      <item itemvalue="Python.map_generator" />
     </list>
-    <recent_temporary>
-      <list>
-        <item itemvalue="Python.map_generator" />
-      </list>
-    </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
@@ -213,7 +185,7 @@
       <workItem from="1788677811501" duration="4315000" />
       <workItem from="1788747715845" duration="7000" />
       <workItem from="1788762199707" duration="1330000" />
-      <workItem from="1788837662007" duration="1428000" />
+      <workItem from="1788837662007" duration="4218000" />
     </task>
     <task id="LOCAL-00001" summary="initial push">
       <option name="closed" value="true" />
@@ -487,7 +459,15 @@
       <option name="project" value="LOCAL" />
       <updated>1788682136450</updated>
     </task>
-    <option name="localTasksCounter" value="35" />
+    <task id="LOCAL-00035" summary="修复金币二次显示、拾取的问题。">
+      <option name="closed" value="true" />
+      <created>1788842107333</created>
+      <option name="number" value="00035" />
+      <option name="presentableId" value="LOCAL-00035" />
+      <option name="project" value="LOCAL" />
+      <updated>1788842107333</updated>
+    </task>
+    <option name="localTasksCounter" value="36" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -544,7 +524,6 @@
   <component name="VcsManagerConfiguration">
     <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
     <option name="SHOW_DIRTY_RECURSIVELY" value="true" />
-    <MESSAGE value="添加层叠元素，完善地图4，优化运行速度。" />
     <MESSAGE value="添加箭头元素和相关判定，添加地图5（关于箭头的新手指导），优化车标移动逻辑。" />
     <MESSAGE value="添加注销页面，优化用户数据读取错误处理，添加地图进度保存和显示。" />
     <MESSAGE value="修正为绘图时先翻转后旋转及相关地图数据，添加地图6、7、8，添加滚动条使用提示，将车标设置透明防止遮挡地图元素。" />
@@ -569,10 +548,11 @@
     <MESSAGE value="添加地图创作器2.0。添加结算界面金币显示，每通过新关卡获得10金币。" />
     <MESSAGE value="默认关闭方向指引，并引导玩家打开。优化地图创作器，添加地图16。" />
     <MESSAGE value="新增Coin类，地图绘制金币图像，可拾取一次。优化文件结构。" />
-    <option name="LAST_COMMIT_MESSAGE" value="新增Coin类，地图绘制金币图像，可拾取一次。优化文件结构。" />
+    <MESSAGE value="修复金币二次显示、拾取的问题。" />
+    <option name="LAST_COMMIT_MESSAGE" value="修复金币二次显示、拾取的问题。" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/Maze$map_generator2.coverage" NAME="map_generator2 覆盖结果" MODIFIED="1788594164153" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="D:\documents\pyprojects\Maze\map_tmp" />
-    <SUITE FILE_PATH="coverage/Maze$main.coverage" NAME="main 覆盖结果" MODIFIED="1788841688154" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Maze$map_generator2.coverage" NAME="map_generator2 覆盖结果" MODIFIED="1788844365754" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="D:\documents\pyprojects\Maze\map_generate" />
+    <SUITE FILE_PATH="coverage/Maze$main.coverage" NAME="main 覆盖结果" MODIFIED="1788844705781" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>

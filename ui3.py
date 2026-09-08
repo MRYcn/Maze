@@ -10,7 +10,7 @@ class UI3:
         self.back_rect = self.copy_rect = self.update_rect = None
         font = pygame.font.Font(game.resource_path('res/font/DFPGB_Y5.ttf'), 45)
         texts = ['软件名：迷宫大挑战',
-                 '版本：1.0.0',
+                 '版本：1.0.3',
                  '程序设计：Byte豚/MRYcn，美术设计：Lotus_Yi',
                  '联系方式：yrk202105152030@outlook.com',
                  '开源许可证：MIT License，详见LICENSE',
