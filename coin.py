@@ -11,5 +11,5 @@ class Coin:
         self.num = coin_num
 
     def display(self):
-        if self.game.ui4.i not in self.game.data['data']['coin_collected'].keys() or self.id not in self.game.data['data']['coin_collected'][self.game.ui4.i]:
+        if str(self.game.ui4.i) not in list(self.game.data['data']['coin_collected'].keys()) or self.id not in self.game.data['data']['coin_collected'][str(self.game.ui4.i)]:
             self.game.blit_to_sc(self.img, self.loc, self.ang)

@@ -47,12 +47,12 @@ class Navigator:
         if self.coin_sufs:
             for suf in self.coin_sufs:
                 if suf.__class__.__name__ == "Coin" and suf.loc == (600, 255):
-                    if self.game.ui4.i not in self.game.data['data']['coin_collected'].keys() or (self.game.ui4.i in self.game.data['data']['coin_collected'].keys() and suf.id not in self.game.data['data']['coin_collected'][self.game.ui4.i]):
+                    if str(self.game.ui4.i) not in list(self.game.data['data']['coin_collected'].keys()) or (str(self.game.ui4.i) in list(self.game.data['data']['coin_collected'].keys()) and suf.id not in self.game.data['data']['coin_collected'][str(self.game.ui4.i)]):
                         self.game.data['data']['coins'] += suf.num
-                        if self.game.ui4.i not in self.game.data['data']['coin_collected'].keys():
-                            self.game.data['data']['coin_collected'][self.game.ui4.i] = []
-                        self.game.data['data']['coin_collected'][self.game.ui4.i].append(suf.id)
-                    break
+                        if str(self.game.ui4.i) not in list(self.game.data['data']['coin_collected'].keys()):
+                            self.game.data['data']['coin_collected'][str(self.game.ui4.i)] = []
+                        self.game.data['data']['coin_collected'][str(self.game.ui4.i)].append(suf.id)
+                        break
 
 
 
