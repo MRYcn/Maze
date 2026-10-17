@@ -61,11 +61,15 @@ class Navigator:
             self.end = None
             self.coin_sufs = []
             self.game.beginning = True
+            tmp_coin_addition = self.mm.map_info['base_coin']
             if self.game.ui4.i + 1 not in self.game.data['data']['map']:
                 self.game.data['data']['map'].append(self.game.ui4.i + 1)
-                self.game.data['data']['coins'] += 10
+                tmp_coin_addition += self.mm.map_info['pass_coin']
+                if not self.game.data['data']['preference']['directional_guidance']:
+                    tmp_coin_addition += 2
                 self.game.ui4.update_progress()
-                self.game.ui9.coin_addition = 10
+            self.game.data['data']['coins'] += tmp_coin_addition
+            self.game.ui9.coin_addition = tmp_coin_addition
             self.game.ui4.update_coin()
             return
 

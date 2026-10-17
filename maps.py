@@ -33,6 +33,7 @@ class Map_Manager:
         self.press_pos = False
         self.action = None
         self.map_sufs = []
+        self.map_info = {}
 
     def update(self):  # st: game.st
         if not self.navigator.moving and self.navigator.press_pos:
@@ -200,3 +201,7 @@ class Map_Manager:
         end.loc = (map_dict['end'][0], map_dict['end'][1])
         end.ang = 0
         self.map_sufs.append(end)
+
+        self.map_info = {}
+        self.map_info['base_coin'] = map_dict['info']['base_coin']
+        self.map_info['pass_coin'] = map_dict['info']['pass_coin']

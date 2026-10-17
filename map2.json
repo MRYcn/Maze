@@ -72,5 +72,9 @@
         300
       ]
     ]
-  ]
+  ],
+  "info": {
+    "base_coin": 1,
+    "pass_coin": 2
+  }
 }

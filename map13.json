@@ -649,5 +649,9 @@
       180,
       "green_straight"
     ]
-  ]
+  ],
+  "info": {
+    "base_coin": 2,
+    "pass_coin": 4
+  }
 }

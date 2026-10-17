@@ -186,5 +186,9 @@
       "red_turn",
       false
     ]
-  ]
+  ],
+  "info": {
+    "base_coin": 1,
+    "pass_coin": 2
+  }
 }

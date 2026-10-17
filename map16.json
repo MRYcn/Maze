@@ -1008,5 +1008,9 @@
       "green_turn",
       false
     ]
-  ]
+  ],
+  "info": {
+    "base_coin": 2,
+    "pass_coin": 4
+  }
 }

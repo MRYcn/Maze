@@ -9,11 +9,26 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="1ec7c00b-4d51-407a-adb2-c1dc6427b459" name="更改" comment="添加地图17。">
-      <change afterPath="$PROJECT_DIR$/map17.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/map_generate/map.xlsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/map1.json" beforeDir="false" afterPath="$PROJECT_DIR$/map1.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/map10.json" beforeDir="false" afterPath="$PROJECT_DIR$/map10.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/map11.json" beforeDir="false" afterPath="$PROJECT_DIR$/map11.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/map12.json" beforeDir="false" afterPath="$PROJECT_DIR$/map12.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/map13.json" beforeDir="false" afterPath="$PROJECT_DIR$/map13.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/map14.json" beforeDir="false" afterPath="$PROJECT_DIR$/map14.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/map15.json" beforeDir="false" afterPath="$PROJECT_DIR$/map15.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/map16.json" beforeDir="false" afterPath="$PROJECT_DIR$/map16.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/map17.json" beforeDir="false" afterPath="$PROJECT_DIR$/map17.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/map2.json" beforeDir="false" afterPath="$PROJECT_DIR$/map2.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/map3.json" beforeDir="false" afterPath="$PROJECT_DIR$/map3.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/map4.json" beforeDir="false" afterPath="$PROJECT_DIR$/map4.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/map5.json" beforeDir="false" afterPath="$PROJECT_DIR$/map5.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/map6.json" beforeDir="false" afterPath="$PROJECT_DIR$/map6.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/map7.json" beforeDir="false" afterPath="$PROJECT_DIR$/map7.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/map8.json" beforeDir="false" afterPath="$PROJECT_DIR$/map8.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/map9.json" beforeDir="false" afterPath="$PROJECT_DIR$/map9.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/maps.py" beforeDir="false" afterPath="$PROJECT_DIR$/maps.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ui3.py" beforeDir="false" afterPath="$PROJECT_DIR$/ui3.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/navigator.py" beforeDir="false" afterPath="$PROJECT_DIR$/navigator.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -81,7 +96,7 @@
     &quot;last_opened_file_path&quot;: &quot;/home/mry/下载/Maze/map_tmp&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
     &quot;run.code.analysis.last.selected.profile&quot;: &quot;aDefault&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;settings.json.schema&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;settings.codegpt.prompts&quot;,
     &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
 }</component>
@@ -160,7 +175,6 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-c7e53b3be11b-JavaScript-PY-253.28294.336" />
         <option value="bundled-python-sdk-0978a7220b69-9867c7d4c0a4-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.28294.336" />
       </set>
     </attachedChunks>
@@ -186,6 +200,9 @@
       <workItem from="1788747715845" duration="7000" />
       <workItem from="1788762199707" duration="1330000" />
       <workItem from="1788837662007" duration="4218000" />
+      <workItem from="1788844886450" duration="372000" />
+      <workItem from="1788941359218" duration="43000" />
+      <workItem from="1790573012129" duration="36000" />
     </task>
     <task id="LOCAL-00001" summary="initial push">
       <option name="closed" value="true" />
@@ -467,7 +484,15 @@
       <option name="project" value="LOCAL" />
       <updated>1788842107333</updated>
     </task>
-    <option name="localTasksCounter" value="36" />
+    <task id="LOCAL-00036" summary="添加地图17。">
+      <option name="closed" value="true" />
+      <created>1788844892938</created>
+      <option name="number" value="00036" />
+      <option name="presentableId" value="LOCAL-00036" />
+      <option name="project" value="LOCAL" />
+      <updated>1788844892939</updated>
+    </task>
+    <option name="localTasksCounter" value="37" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -524,7 +549,6 @@
   <component name="VcsManagerConfiguration">
     <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
     <option name="SHOW_DIRTY_RECURSIVELY" value="true" />
-    <MESSAGE value="添加箭头元素和相关判定，添加地图5（关于箭头的新手指导），优化车标移动逻辑。" />
     <MESSAGE value="添加注销页面，优化用户数据读取错误处理，添加地图进度保存和显示。" />
     <MESSAGE value="修正为绘图时先翻转后旋转及相关地图数据，添加地图6、7、8，添加滚动条使用提示，将车标设置透明防止遮挡地图元素。" />
     <MESSAGE value="添加地图9、10,修复车标到终点时随机崩溃的BUG，添加官网访问按钮。" />
@@ -549,10 +573,11 @@
     <MESSAGE value="默认关闭方向指引，并引导玩家打开。优化地图创作器，添加地图16。" />
     <MESSAGE value="新增Coin类，地图绘制金币图像，可拾取一次。优化文件结构。" />
     <MESSAGE value="修复金币二次显示、拾取的问题。" />
-    <option name="LAST_COMMIT_MESSAGE" value="修复金币二次显示、拾取的问题。" />
+    <MESSAGE value="添加地图17。" />
+    <option name="LAST_COMMIT_MESSAGE" value="添加地图17。" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/Maze$map_generator2.coverage" NAME="map_generator2 覆盖结果" MODIFIED="1788844365754" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="D:\documents\pyprojects\Maze\map_generate" />
-    <SUITE FILE_PATH="coverage/Maze$main.coverage" NAME="main 覆盖结果" MODIFIED="1788844705781" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Maze$main.coverage" NAME="main 覆盖结果" MODIFIED="1788941381431" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
