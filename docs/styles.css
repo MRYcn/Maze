@@ -189,10 +189,11 @@ button { font: inherit; cursor: pointer; }
 
 .game-frame {
   position: relative; width: 100%; aspect-ratio: 1285 / 586; min-height: 300px;
-  border-radius: 16px; overflow: hidden; outline: none;
+  border-radius: 16px; overflow: hidden; outline: none; touch-action: manipulation;
   background: url("assets/game_bg.png") center / cover no-repeat, #eaf5ff;
   border: 1px solid #dce8f8; cursor: crosshair; isolation: isolate;
 }
+.game-frame:fullscreen { width: 100vw; height: 100vh; aspect-ratio: auto; border-radius: 0; border: 0; }
 .game-frame:focus-visible { box-shadow: 0 0 0 3px rgba(47,125,246,.4); }
 .game-world { position: absolute; inset: 0; transition: transform .28s cubic-bezier(.22,.8,.3,1); will-change: transform; }
 .tile { position: absolute; width: 7.7821%; height: 17.0648%; transform-origin: center; pointer-events: none; }
@@ -244,6 +245,8 @@ button { font: inherit; cursor: pointer; }
 .win-panel p { margin: 0 0 20px; color: var(--muted); font-size: 14px; }
 .win-actions { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
 .win-actions .btn { padding: 10px 20px; font-size: 14px; }
+.mobile-controls { display: none; }
+.landscape-tip { display: none; }
 .play-footnote { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-top: 14px; font-size: 12px; color: var(--muted); }
 
 /* ---------- 关卡一览 ---------- */
@@ -306,15 +309,40 @@ button { font: inherit; cursor: pointer; }
   .rules-top, .feature-grid, .legend-grid { grid-template-columns: 1fr 1fr; }
   .level-grid { grid-template-columns: repeat(3, 1fr); gap: 12px; }
   .play-shell { padding: 14px; }
-  .game-frame { min-height: 210px; }
+  .game-frame { min-height: 0; }
   .hud-item { font-size: 10px; padding: 3px 8px; }
   .hud-item b { font-size: 11px; }
   .game-hint { font-size: 10px; padding: 4px 10px; }
   .float-badge { display: none; }
+  .chip { min-width: 44px; height: 42px; font-size: 14px; }
+  .tool-btn { padding: 10px 12px; min-height: 42px; }
+  .level-chips { width: 100%; }
+  .toolbar-actions { width: 100%; }
+  .toolbar-actions .tool-btn { flex: 1 1 auto; }
+  .mobile-controls {
+    display: grid; grid-template-columns: repeat(3, 56px); grid-template-rows: repeat(2, 56px);
+    gap: 8px; justify-content: center; margin-top: 16px;
+  }
+  .dpad-btn {
+    width: 56px; height: 56px; border-radius: 14px;
+    border: 1px solid #bcd7ff; background: #fff; color: var(--blue-deep);
+    font-size: 24px; font-weight: 800; line-height: 1;
+    box-shadow: 0 6px 14px rgba(47,125,246,.12); touch-action: manipulation;
+    transition: transform .12s, background .12s, color .12s;
+  }
+  .dpad-btn:active { background: var(--blue); color: #fff; transform: scale(.95); }
+  .dpad-up { grid-column: 2; grid-row: 1; }
+  .dpad-left { grid-column: 1; grid-row: 2; }
+  .dpad-down { grid-column: 2; grid-row: 2; }
+  .dpad-right { grid-column: 3; grid-row: 2; }
+  .landscape-tip { display: block; text-align: center; font-size: 12px; color: var(--muted); margin: 12px 0 0; }
+  .play-footnote { flex-direction: column; gap: 4px; }
 }
 @media (max-width: 480px) {
   .rules-top, .feature-grid, .legend-grid { grid-template-columns: 1fr; }
   .level-grid { grid-template-columns: repeat(2, 1fr); }
   .hero-stats { flex-wrap: wrap; }
   .win-panel { padding: 22px; }
+  .mobile-controls { grid-template-columns: repeat(3, 52px); grid-template-rows: repeat(2, 52px); }
+  .dpad-btn { width: 52px; height: 52px; font-size: 22px; }
 }

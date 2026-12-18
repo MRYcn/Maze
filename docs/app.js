@@ -41,6 +41,7 @@
     restartBtn: document.getElementById('restartBtn'),
     guidanceBtn: document.getElementById('guidanceBtn'),
     soundBtn: document.getElementById('soundBtn'),
+    fullscreenBtn: document.getElementById('fullscreenBtn'),
     levelChips: document.getElementById('levelChips'),
     levelGrid: document.getElementById('levelGrid')
   };
@@ -173,7 +174,9 @@
     el.win.hidden = true;
     updateView();
     updateHUD();
-    el.hint.textContent = hintFor(index);
+    var hint = hintFor(index);
+    if (window.matchMedia && window.matchMedia('(pointer: coarse)').matches) hint += ' · 可用下方方向键';
+    el.hint.textContent = hint;
     renderLevelChips();
     el.frame.focus({ preventScroll: true });
     if (scrollIntoView) document.getElementById('play').scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -378,6 +381,26 @@
       event.preventDefault();
       tryMove(map[event.key]);
     }
+  });
+
+  /* 手机端方向键 */
+  var dpadButtons = document.querySelectorAll ? document.querySelectorAll('.dpad-btn') : [];
+  Array.prototype.forEach.call(dpadButtons, function (btn) {
+    btn.addEventListener('click', function () {
+      tryMove(Number(btn.getAttribute('data-dir')));
+    });
+  });
+
+  /* 全屏体验 */
+  el.fullscreenBtn.addEventListener('click', function () {
+    if (document.fullscreenElement) {
+      if (document.exitFullscreen) document.exitFullscreen().catch(function () {});
+    } else if (el.frame.requestFullscreen) {
+      el.frame.requestFullscreen().catch(function () {});
+    }
+  });
+  document.addEventListener('fullscreenchange', function () {
+    el.fullscreenBtn.textContent = document.fullscreenElement ? '退出全屏 ⛶' : '全屏体验 ⛶';
   });
 
   el.restartBtn.addEventListener('click', function () { if (game) startLevel(game.level); });

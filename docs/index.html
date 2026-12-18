@@ -167,6 +167,7 @@
               <button type="button" class="tool-btn" id="guidanceBtn" aria-pressed="false">方向指引：关</button>
               <button type="button" class="tool-btn" id="soundBtn" aria-pressed="true">音效：开</button>
               <button type="button" class="tool-btn primary-outline" id="restartBtn">重新开始</button>
+              <button type="button" class="tool-btn" id="fullscreenBtn">全屏体验 ⛶</button>
             </div>
           </div>
 
@@ -197,8 +198,16 @@
             </div>
           </div>
 
+          <div class="mobile-controls" id="mobileControls" aria-label="触屏方向控制">
+            <button type="button" class="dpad-btn dpad-up" data-dir="90" aria-label="向上">↑</button>
+            <button type="button" class="dpad-btn dpad-left" data-dir="180" aria-label="向左">←</button>
+            <button type="button" class="dpad-btn dpad-down" data-dir="270" aria-label="向下">↓</button>
+            <button type="button" class="dpad-btn dpad-right" data-dir="0" aria-label="向右">→</button>
+          </div>
+          <p class="landscape-tip">横屏或全屏体验更佳 · 点击下方方向键即可前进</p>
+
           <div class="play-footnote">
-            <span>操作：点击车标周围选择方向（网页版也可用 ↑ ← → ↓ 键）</span>
+            <span>操作：点击车标周围选择方向，或使用方向键 / 下方触屏按钮</span>
             <span>规则：不能 180° 掉头 · 箭头与道路开口必须遵守</span>
           </div>
         </div>
