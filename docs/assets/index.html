@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="迷宫大挑战 · 本地网页版：操控车标，在层叠道路与单向箭头中规划路线，完成 17 关逻辑解谜。">
+  <title>迷宫大挑战 · 本地网页版</title>
+  <link rel="icon" href="assets/icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+
+  <!-- 顶部导航 -->
+  <header class="site-header">
+    <a class="brand" href="#top">
+      <img src="assets/icon.png" alt="迷宫大挑战图标">
+      <span class="brand-text">迷宫大挑战<small>MAZE CHALLENGE</small></span>
+    </a>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="#about">游戏简介</a>
+      <a href="#rules">玩法图鉴</a>
+      <a href="#play">在线试玩</a>
+      <a href="#levels">关卡一览</a>
+      <a href="#credits">关于</a>
+    </nav>
+    <a class="header-cta" href="#play">立即挑战 <span aria-hidden="true">→</span></a>
+  </header>
+
+  <main>
+    <!-- 首屏 -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <span class="eyebrow">经典迷宫 · 逻辑解谜 · 单键操作</span>
+          <h1>迷宫<span>大挑战</span></h1>
+          <p class="hero-lead">车标始终在屏幕中央，移动的是整座迷宫。<br>选择方向、读懂箭头、利用层叠道路，<br>找到从起点通往终点的既定路径。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#play">开始试玩 <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-ghost" href="#rules">先看玩法</a>
+          </div>
+          <ul class="hero-stats">
+            <li><strong>17</strong><span>精心设计的关卡</span></li>
+            <li><strong>4</strong><span>方向选择</span></li>
+            <li><strong>1</strong><span>只鼠标即可操作</span></li>
+          </ul>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-card">
+            <div class="hero-card-top">
+              <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+              <span class="hero-card-label">第 07 关 · 单向街区</span>
+            </div>
+            <div class="hero-mini-maze">
+              <svg viewBox="0 0 320 190" preserveAspectRatio="xMidYMid meet">
+                <path d="M20 20 H300 V170 H20 Z" />
+                <path d="M80 20 V95 H160 V20 M240 20 V95 H160" />
+                <path d="M20 75 H80 M240 75 H300 M20 125 H110 V170 M210 170 V125 H300" />
+                <path d="M110 95 H210 V125" />
+                <circle cx="160" cy="110" r="11" fill="#2f7df6" />
+                <path d="M160 101 L167 116 L160 112 L153 116 Z" fill="#fff" />
+                <circle cx="288" cy="157" r="9" fill="#ff8a7a" />
+              </svg>
+            </div>
+            <div class="hero-card-bottom">
+              <span>可通行方向</span>
+              <b>↑ → ↓</b>
+            </div>
+          </div>
+          <span class="float-badge badge-one">不可 180° 掉头</span>
+          <span class="float-badge badge-two">注意箭头约束</span>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about">向下探索 <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <!-- 游戏简介 -->
+    <section id="about" class="section section-about">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">ABOUT THE GAME</span>
+          <h2>把课桌上的迷宫，搬回屏幕</h2>
+          <p>“导航车、窨井盖、粘土商店……还记得小学时候的迷宫吗？”这一次，迷宫大挑战把记忆里的单向路和导航车重新带回来。</p>
+        </div>
+        <div class="about-grid">
+          <figure class="collage-figure">
+            <img src="assets/collage.jpg" alt="迷宫大挑战游戏画面拼图" loading="lazy">
+            <figcaption>原作游戏画面 · 由 Lotus_Yi 设计</figcaption>
+          </figure>
+          <div class="about-content">
+            <p class="about-quote">从单一的黑白迷宫，到平原、山地主题，每一个主题何尝不是一个新的体验？现在，导航车还是那个你，道路还是那个单向路。</p>
+            <p class="about-quote">那些课桌上画的迷宫、抢着当“第一个走出去”的劲儿，这次换种方式，陪你再闯一次。</p>
+            <h3 class="feature-title">游戏特色</h3>
+            <div class="feature-grid">
+              <div class="feature"><span class="feature-icon">◉</span><div><b>仅需鼠标</b><small>点击车标周围选择前进方向</small></div></div>
+              <div class="feature"><span class="feature-icon">⌁</span><div><b>清晰引导</b><small>标志与新手提示贯穿前几关</small></div></div>
+              <div class="feature"><span class="feature-icon">◇</span><div><b>逻辑解谜</b><small>看懂道路开口与箭头规则</small></div></div>
+              <div class="feature"><span class="feature-icon">▤</span><div><b>关卡众多</b><small>17 关循序渐进，难度递增</small></div></div>
+              <div class="feature"><span class="feature-icon">☀</span><div><b>视觉友好</b><small>柔和的蓝色渐变与舒适配色</small></div></div>
+              <div class="feature"><span class="feature-icon">≡</span><div><b>界面简约</b><small>只保留真正需要的信息</small></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 玩法图鉴 -->
+    <section id="rules" class="section section-rules">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">HOW TO PLAY</span>
+          <h2>玩法图鉴</h2>
+          <p>车标停在画面中的固定位置，整张地图随前进方向滚动。你只需要决定“往哪走”。</p>
+        </div>
+        <div class="rules-top">
+          <article class="rule-card card">
+            <span class="rule-num">01</span>
+            <h3>选方向</h3>
+            <p>在车标周围点击，系统会判断你选择的上、下、左、右四个方向之一；网页版另外支持方向键。</p>
+          </article>
+          <article class="rule-card card">
+            <span class="rule-num">02</span>
+            <h3>守规则</h3>
+            <p>道路有开口限制，箭头规定直行或转向，并且<b>任何时候都不能 180° 掉头</b>。</p>
+          </article>
+          <article class="rule-card card">
+            <span class="rule-num">03</span>
+            <h3>到终点</h3>
+            <p>让红色的终点圆点滚动到车标位置即可过关；沿途金币会计入你的收藏。</p>
+          </article>
+        </div>
+        <div class="legend-title"><h3>道路与标志图鉴</h3><span>图案均来自原游戏素材</span></div>
+        <div class="legend-grid" id="legendGrid">
+          <div class="legend-item"><div class="legend-img"><img src="assets/navigator.png" alt="车标"></div><h4>车标</h4><p>你操控的导航车，始终位于画面固定位置。</p></div>
+          <div class="legend-item"><div class="legend-img"><img src="assets/start.png" alt="起点"></div><h4>起点</h4><p>绿色圆点，每一关的出发位置。</p></div>
+          <div class="legend-item"><div class="legend-img"><img src="assets/end.png" alt="终点"></div><h4>终点</h4><p>红色圆点，移动到车标处即完成关卡。</p></div>
+          <div class="legend-item"><div class="legend-img"><img src="assets/straight.png" alt="直行路"></div><h4>直行路</h4><p>只能沿道路方向通过，不能从侧面转入。</p></div>
+          <div class="legend-item"><div class="legend-img"><img src="assets/turn.png" alt="弯道"></div><h4>弯道</h4><p>道路在此转弯，只能沿着开口方向行驶。</p></div>
+          <div class="legend-item"><div class="legend-img"><img src="assets/three.png" alt="三岔路"></div><h4>三岔路</h4><p>三个方向可走，唯一封闭的一侧不可通过。</p></div>
+          <div class="legend-item"><div class="legend-img"><img src="assets/four.png" alt="四岔路"></div><h4>四岔路</h4><p>四个方向全部连通，但仍不能原地掉头。</p></div>
+          <div class="legend-item"><div class="legend-img"><img src="assets/impasse.png" alt="死胡同"></div><h4>死胡同</h4><p>只留一个开口，走到这里必须原路返回。</p></div>
+          <div class="legend-item"><div class="legend-img"><img src="assets/floor.png" alt="空白地面"></div><h4>空白地面</h4><p>没有道路，只能保持当前方向继续前进。</p></div>
+          <div class="legend-item"><div class="legend-img"><img src="assets/red_straight.png" alt="直行箭头"></div><h4>直行箭头</h4><p>遇到与其方向一致的箭头时，必须沿箭头直行。</p></div>
+          <div class="legend-item"><div class="legend-img"><img src="assets/red_turn.png" alt="转向箭头"></div><h4>转向箭头</h4><p>箭头要求向指定一侧转弯，红蓝黄绿对应不同规则。</p></div>
+          <div class="legend-item"><div class="legend-img"><img src="assets/coins/coin_1.png" alt="金币"></div><h4>金币</h4><p>经过即可收集，每个关卡只计一次。</p></div>
+        </div>
+        <div class="note-strip">
+          <span class="note-icon">!</span>
+          <p><b>关键机制：道路层叠。</b>同一个格子上可能同时存在多层道路，各自允许不同的方向；只要其中一层允许，你就可以朝那个方向前进。这正是原作解谜的核心。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 在线试玩 -->
+    <section id="play" class="section section-play">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">PLAY IN BROWSER</span>
+          <h2>在线试玩</h2>
+          <p>使用原项目的 17 张地图数据与美术资源复刻核心玩法。进度保存在本机浏览器中。</p>
+        </div>
+
+        <div class="play-shell card">
+          <div class="play-toolbar">
+            <div class="level-chips" id="levelChips" aria-label="选择关卡"></div>
+            <div class="toolbar-actions">
+              <button type="button" class="tool-btn" id="guidanceBtn" aria-pressed="false">方向指引：关</button>
+              <button type="button" class="tool-btn" id="soundBtn" aria-pressed="true">音效：开</button>
+              <button type="button" class="tool-btn primary-outline" id="restartBtn">重新开始</button>
+            </div>
+          </div>
+
+          <div class="game-frame" id="gameFrame" tabindex="0" aria-label="迷宫游戏区域，点击车标周围选择方向">
+            <div class="game-world" id="gameWorld"></div>
+            <svg class="guidance-layer" id="guidanceLayer" viewBox="0 0 1285 586" preserveAspectRatio="none" aria-hidden="true">
+              <line id="guidanceLine" x1="600" y1="255" x2="900" y2="255" stroke="#e8453c" stroke-width="4" stroke-dasharray="12 10" opacity="0.85"></line>
+            </svg>
+            <div class="navigator" id="navigator"><img src="assets/navigator.png" alt="车标"></div>
+            <div class="game-hud">
+              <span class="hud-item">关卡 <b id="hudLevel">1</b></span>
+              <span class="hud-item">步数 <b id="hudSteps">0</b></span>
+              <span class="hud-item">朝向 <b id="hudFacing">↑</b></span>
+              <span class="hud-item hud-coin"><img src="assets/coins/coin_1.png" alt=""><b id="hudCoins">0</b></span>
+            </div>
+            <div class="game-hint" id="gameHint">点击车标右侧，向右前进 →</div>
+            <div class="invalid-flash" id="invalidFlash">此方向不可通行</div>
+            <div class="win-overlay" id="winOverlay" hidden>
+              <div class="win-panel">
+                <img src="assets/finished_icon.png" alt="完成">
+                <h3 id="winTitle">关卡完成！</h3>
+                <p id="winDesc">获得金币 +3</p>
+                <div class="win-actions">
+                  <button type="button" class="btn btn-primary" id="nextLevelBtn">下一关 →</button>
+                  <button type="button" class="btn btn-ghost" id="replayBtn">再玩一次</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="play-footnote">
+            <span>操作：点击车标周围选择方向（网页版也可用 ↑ ← → ↓ 键）</span>
+            <span>规则：不能 180° 掉头 · 箭头与道路开口必须遵守</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 关卡一览 -->
+    <section id="levels" class="section section-levels">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">ALL LEVELS</span>
+          <h2>17 关，循序渐进</h2>
+          <span class="update-note">目前更新至第 17 关，关卡正在逐步更新中</span>
+          <p>从一条直路开始，到多层道路与密集单向箭头。点击已解锁的关卡可直接进入试玩。</p>
+        </div>
+        <div class="level-grid" id="levelGrid"></div>
+      </div>
+    </section>
+
+    <!-- 关于与制作 -->
+    <section id="credits" class="section section-credits">
+      <div class="wrap credits-grid">
+        <div>
+          <span class="kicker">CREDITS</span>
+          <h2>关于这个项目</h2>
+          <p>本地网页版依据工作区内的 Python 游戏项目（迷宫大挑战 v1.0.3）制作，地图数据与原版 17 个 JSON 文件完全一致，图标、道路、箭头、金币和关卡封面均复用原项目资源。</p>
+          <p class="muted">本页为本地演示站点，不收集任何数据；游戏进度仅保存在当前浏览器的本地存储中。</p>
+        </div>
+        <div class="credit-list">
+          <div><span>程序设计</span><b>Byte豚 (MRYcn)</b></div>
+          <div><span>美术设计</span><b>Lotus_Yi</b></div>
+          <div><span>原作许可</span><b>MIT License</b></div>
+          <div><span>版本</span><b>1.0.3</b></div>
+          <div><span>原作官网</span><a href="https://mrycn.github.io/Maze" target="_blank" rel="noopener">mrycn.github.io/Maze ↗</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 MRYcn, Lotus_Yi · 迷宫大挑战</span>
+      <span>本地网页版 · 依据工作区游戏项目制作</span>
+    </div>
+  </footer>
+
+  <script src="data/maps.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

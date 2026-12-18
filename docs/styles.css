@@ -128,12 +128,13 @@ button { font: inherit; cursor: pointer; }
 .section-head h2 { font-size: clamp(30px, 3.4vw, 42px); line-height: 1.25; margin: 0 0 14px; letter-spacing: -.02em; }
 .section-head p { color: var(--muted); font-size: 16px; margin: 0; }
 .section-about { background: #fff; }
-.about-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 48px; align-items: center; }
-.collage-figure { margin: 0; background: var(--blue-soft); padding: 18px; border-radius: 22px; }
-.collage-figure img { width: 100%; border-radius: 12px; }
+.about-grid { display: grid; grid-template-columns: minmax(260px, .78fr) 1.22fr; gap: 56px; align-items: center; }
+.collage-figure { margin: 0; background: var(--blue-soft); padding: 16px; border-radius: 22px; width: 100%; max-width: 400px; justify-self: center; }
+.collage-figure img { width: 100%; aspect-ratio: 5 / 6; object-fit: cover; object-position: center 18%; border-radius: 12px; }
 .collage-figure figcaption { text-align: center; font-size: 12px; color: var(--muted); padding: 12px 0 2px; }
 .about-quote { font-size: 16px; color: #344562; margin: 0 0 14px; }
-.feature-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 26px; }
+.feature-title { font-size: 17px; margin: 26px 0 12px; padding-left: 12px; border-left: 3px solid var(--blue); }
+.feature-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 0; }
 .feature { display: flex; gap: 12px; align-items: center; padding: 14px; border: 1px solid var(--line); border-radius: 14px; background: #fbfdff; }
 .feature-icon { width: 36px; height: 36px; flex: none; display: grid; place-items: center; border-radius: 10px; background: var(--blue-soft); color: var(--blue); font-size: 18px; font-weight: 800; }
 .feature b { display: block; font-size: 14px; }
@@ -247,6 +248,11 @@ button { font: inherit; cursor: pointer; }
 
 /* ---------- 关卡一览 ---------- */
 .section-levels { background: linear-gradient(180deg, #f7faff, #fff); }
+.update-note {
+  display: inline-block; margin: -2px 0 12px; padding: 5px 12px;
+  background: #fff5dc; border: 1px solid #f0dca8; border-radius: 999px;
+  color: #8a6a22; font-size: 12px; font-weight: 700;
+}
 .level-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 18px; }
 .level-card { background: none; border: 0; padding: 0; text-align: center; position: relative; transition: transform .2s; }
 .level-card:hover:not(:disabled) { transform: translateY(-6px); }
