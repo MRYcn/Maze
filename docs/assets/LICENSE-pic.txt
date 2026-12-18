@@ -1,0 +1,23 @@
+# 第三方素材
+
+## 音乐
+1. - 文件名: background.ogg
+   - 音乐名: Ambient Atmosphere
+   - 作者: AtlasAudio
+   - 来源: Pixabay(https://pixabay.com/music/meditationspiritual-ambient-atmosphere-511882/)
+   - 协议: Pixabay Content License
+   - 用途: 背景音乐
+
+2. - 文件名: completion.ogg
+   - 音乐名:
+   - 作者:
+   - 来源:
+   - 协议:
+   - 用途: 结算音效
+
+3. - 文件名: click_effect.ogg
+   - 音乐名: drop_003
+   - 作者: Kenney
+   - 来源: Kenney(https://kenney.nl/assets/interface-sounds)
+   - 协议: Creative Commons Zero(CC0)
+   - 用途: 点击音效

@@ -8,27 +8,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="1ec7c00b-4d51-407a-adb2-c1dc6427b459" name="更改" comment="添加地图17。">
+    <list default="true" id="1ec7c00b-4d51-407a-adb2-c1dc6427b459" name="更改" comment="添加金币机制，包含基础金币、过关奖励金币、是否关闭红线指引的奖励金币。">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/map1.json" beforeDir="false" afterPath="$PROJECT_DIR$/map1.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/map10.json" beforeDir="false" afterPath="$PROJECT_DIR$/map10.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/map11.json" beforeDir="false" afterPath="$PROJECT_DIR$/map11.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/map12.json" beforeDir="false" afterPath="$PROJECT_DIR$/map12.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/map13.json" beforeDir="false" afterPath="$PROJECT_DIR$/map13.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/map14.json" beforeDir="false" afterPath="$PROJECT_DIR$/map14.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/map15.json" beforeDir="false" afterPath="$PROJECT_DIR$/map15.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/map16.json" beforeDir="false" afterPath="$PROJECT_DIR$/map16.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/map17.json" beforeDir="false" afterPath="$PROJECT_DIR$/map17.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/map2.json" beforeDir="false" afterPath="$PROJECT_DIR$/map2.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/map3.json" beforeDir="false" afterPath="$PROJECT_DIR$/map3.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/map4.json" beforeDir="false" afterPath="$PROJECT_DIR$/map4.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/map5.json" beforeDir="false" afterPath="$PROJECT_DIR$/map5.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/map6.json" beforeDir="false" afterPath="$PROJECT_DIR$/map6.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/map7.json" beforeDir="false" afterPath="$PROJECT_DIR$/map7.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/map8.json" beforeDir="false" afterPath="$PROJECT_DIR$/map8.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/map9.json" beforeDir="false" afterPath="$PROJECT_DIR$/map9.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/maps.py" beforeDir="false" afterPath="$PROJECT_DIR$/maps.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/navigator.py" beforeDir="false" afterPath="$PROJECT_DIR$/navigator.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -36,6 +17,11 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="ChangesViewManager" show_ignored="true" />
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_D:/documents/pyprojects/Maze" value="3Mlr0Jluro0kQoCQvxKgTu3u6Pj" />
+    </persistenceIdMap>
+  </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
@@ -73,6 +59,24 @@
   <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="2" id="Add" />
   </component>
+  <component name="ProjectSessionTemplates">
+    <option name="panelTemplate">
+      <template>
+        <option name="ensembleEnabled" value="true" />
+        <option name="ensembleTierId" value="balance" />
+        <option name="modeId" value="plan" />
+        <option name="model">
+          <model>
+            <option name="modelType" value="builtin_id" />
+            <option name="modelValue" value="ensemble" />
+          </model>
+        </option>
+        <option name="targetType" value="BACKGROUND" />
+        <option name="worktreeMode" value="WORKSPACE" />
+      </template>
+    </option>
+    <option name="version" value="1" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -92,11 +96,15 @@
     &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;copilot.chat.legacySessionMetadata.migrated&quot;: &quot;true&quot;,
     &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
     &quot;last_opened_file_path&quot;: &quot;/home/mry/下载/Maze/map_tmp&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
     &quot;run.code.analysis.last.selected.profile&quot;: &quot;aDefault&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;settings.codegpt.prompts&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.github.copilot.settings.customization.CustomizationConfigurable&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
     &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
 }</component>
@@ -492,7 +500,15 @@
       <option name="project" value="LOCAL" />
       <updated>1788844892939</updated>
     </task>
-    <option name="localTasksCounter" value="37" />
+    <task id="LOCAL-00037" summary="添加金币机制，包含基础金币、过关奖励金币、是否关闭红线指引的奖励金币。">
+      <option name="closed" value="true" />
+      <created>1792222140671</created>
+      <option name="number" value="00037" />
+      <option name="presentableId" value="LOCAL-00037" />
+      <option name="project" value="LOCAL" />
+      <updated>1792222140671</updated>
+    </task>
+    <option name="localTasksCounter" value="38" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -549,7 +565,6 @@
   <component name="VcsManagerConfiguration">
     <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
     <option name="SHOW_DIRTY_RECURSIVELY" value="true" />
-    <MESSAGE value="添加注销页面，优化用户数据读取错误处理，添加地图进度保存和显示。" />
     <MESSAGE value="修正为绘图时先翻转后旋转及相关地图数据，添加地图6、7、8，添加滚动条使用提示，将车标设置透明防止遮挡地图元素。" />
     <MESSAGE value="添加地图9、10,修复车标到终点时随机崩溃的BUG，添加官网访问按钮。" />
     <MESSAGE value="更新.gitignore" />
@@ -574,7 +589,8 @@
     <MESSAGE value="新增Coin类，地图绘制金币图像，可拾取一次。优化文件结构。" />
     <MESSAGE value="修复金币二次显示、拾取的问题。" />
     <MESSAGE value="添加地图17。" />
-    <option name="LAST_COMMIT_MESSAGE" value="添加地图17。" />
+    <MESSAGE value="添加金币机制，包含基础金币、过关奖励金币、是否关闭红线指引的奖励金币。" />
+    <option name="LAST_COMMIT_MESSAGE" value="添加金币机制，包含基础金币、过关奖励金币、是否关闭红线指引的奖励金币。" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/Maze$map_generator2.coverage" NAME="map_generator2 覆盖结果" MODIFIED="1788844365754" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="D:\documents\pyprojects\Maze\map_generate" />
