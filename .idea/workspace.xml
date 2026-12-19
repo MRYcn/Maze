@@ -7,8 +7,14 @@
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
+  <component name="BackgroundAgentGlobalSettings">
+    <option name="selectedModelId" value="deepseek-flash" />
+    <option name="selectedProviderName" value="623cc2b4-a6b2-4bc2-ae42-30e772a71120" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="1ec7c00b-4d51-407a-adb2-c1dc6427b459" name="更改" comment="更新网站，采用AI初步制作" />
+    <list default="true" id="1ec7c00b-4d51-407a-adb2-c1dc6427b459" name="更改" comment="更新网站，采用AI初步制作">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -58,19 +64,32 @@
     <ConfirmationsSetting value="2" id="Add" />
   </component>
   <component name="ProjectSessionTemplates">
-    <option name="panelTemplate">
+    <option name="inlineTemplate">
       <template>
-        <option name="ensembleEnabled" value="true" />
-        <option name="ensembleTierId" value="balance" />
-        <option name="modeId" value="plan" />
+        <option name="ensembleEnabled" value="false" />
+        <option name="modeId" value="Agent" />
         <option name="model">
           <model>
-            <option name="modelType" value="builtin_id" />
-            <option name="modelValue" value="ensemble" />
+            <option name="modelProviderName" value="623cc2b4-a6b2-4bc2-ae42-30e772a71120" />
+            <option name="modelType" value="byok_id" />
+            <option name="modelValue" value="deepseek-flash" />
           </model>
         </option>
         <option name="targetType" value="BACKGROUND" />
         <option name="worktreeMode" value="WORKSPACE" />
+      </template>
+    </option>
+    <option name="panelTemplate">
+      <template>
+        <option name="modeId" value="Agent" />
+        <option name="model">
+          <model>
+            <option name="modelProviderName" value="623cc2b4-a6b2-4bc2-ae42-30e772a71120" />
+            <option name="modelType" value="byok_id" />
+            <option name="modelValue" value="deepseek-flash" />
+          </model>
+        </option>
+        <option name="targetType" value="LOCAL" />
       </template>
     </option>
     <option name="version" value="1" />
@@ -100,9 +119,13 @@
     &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
     &quot;last_directory_selection&quot;: &quot;D:/documents/pyprojects/Maze/docs/assets&quot;,
     &quot;last_opened_file_path&quot;: &quot;D:/documents/pyprojects/Maze/docs/assets&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
     &quot;run.code.analysis.last.selected.profile&quot;: &quot;aDefault&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;com.github.copilot.settings.customization.CustomizationConfigurable&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;advanced.settings&quot;,
     &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
     &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
@@ -185,6 +208,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
+        <option value="bundled-js-predefined-d6986cc7102b-c7e53b3be11b-JavaScript-PY-253.28294.336" />
         <option value="bundled-python-sdk-0978a7220b69-9867c7d4c0a4-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.28294.336" />
       </set>
     </attachedChunks>
@@ -213,6 +237,10 @@
       <workItem from="1788844886450" duration="372000" />
       <workItem from="1788941359218" duration="43000" />
       <workItem from="1790573012129" duration="36000" />
+      <workItem from="1797687269349" duration="1322000" />
+      <workItem from="1797688625941" duration="1633000" />
+      <workItem from="1797690317208" duration="38000" />
+      <workItem from="1797691150675" duration="41000" />
     </task>
     <task id="LOCAL-00001" summary="initial push">
       <option name="closed" value="true" />
@@ -526,7 +554,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797603490730</updated>
     </task>
-    <option name="localTasksCounter" value="40" />
+    <task id="LOCAL-00040" summary="更新网站，采用AI初步制作">
+      <option name="closed" value="true" />
+      <created>1797604278672</created>
+      <option name="number" value="00040" />
+      <option name="presentableId" value="LOCAL-00040" />
+      <option name="project" value="LOCAL" />
+      <updated>1797604278672</updated>
+    </task>
+    <option name="localTasksCounter" value="41" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
